@@ -1,6 +1,6 @@
 Welcome to the Rift wiki!
 
-#Rift is a Discord Clone, using an Express Backend, React Frontend with Redux to manage State! Websockets will be used to establish the connection.
+# Rift is a Discord Clone, using an Express Backend, React Frontend with Redux to manage State! Websockets will be used to establish the connection.
 
 The MVP will only include 2 full CRUD features(excluding users).
 Here are its features:
