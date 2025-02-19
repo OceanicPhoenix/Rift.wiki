@@ -4,7 +4,7 @@ Welcome to the Rift wiki!
 This project will use an Express Backend, React Frontend with Redux to manage state! Websockets will be used to establish the connection for real time messaging!
 
 The MVP will only include 2 full CRUD features(excluding users).
-Here are its features:
+Here are some of them:
 1. User:
 - Create: Users can sign up and create an account
 - Read: Users can view own profile or see other users' profiles
@@ -28,3 +28,5 @@ Here are its features:
 - Read: Users can view existing messages, and can scroll up to read previous messages.
 - Update: The owner of the message can edit their message.
 - Delete: The owner of the message can delete their own message.
+
+5. 
