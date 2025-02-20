@@ -1,27 +1,19 @@
 # User Stories
 Discord Clone User Stories
-MVP Features
-Sign Up
+##MVP Features
 
-As an unregistered user, I want to be able to sign up for a new account.
+###Sign Up
 
-When I'm on the /signup page:
+* As an unregistered user, I want to be able to sign up for a new account.
+  * When I'm on the /signup page:
+    * I would like to enter my email, username, password, and confirm password on a clearly laid out form.
+    * I would like the website to create my account upon successful completion of the sign-up form.
+    * Once signed up, I want to be automatically logged in and directed to /channels/@me.
+* When I enter invalid data on the sign-up form:
+  * I would like the website to inform me of the validations I failed to pass.
+  * I would like to see clear error messages for each validation issue.
 
-I would like to enter my email, username, password, and confirm password on a clearly laid out form.
-I would like the website to create my account upon successful completion of the sign-up form.
-Once signed up, I want to be automatically logged in and directed to /channels/@me.
-
-
-When I enter invalid data on the sign-up form:
-
-I would like the website to inform me of the validations I failed to pass.
-I would like to see clear error messages for each validation issue.
-
-
-
-
-
-Log in
+###Log in
 
 As a registered and unauthorized user, I want to be able to log in to the website via a login page.
 
