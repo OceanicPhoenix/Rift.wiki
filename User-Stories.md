@@ -1,6 +1,6 @@
 # User Stories
-Discord Clone User Stories
-##MVP Features
+Rift(Discord Clone) User Stories
+MVP Features
 
 ###Sign Up
 
