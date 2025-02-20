@@ -48,12 +48,12 @@
     * I want to provide a name and optional description.
     * Upon creation, I want the channel to appear in the server's channel list.
 
-* As a channel creator/admin, I want to edit channel details.
+* As a user, I want to edit channel details.
   * When I access channel settings:
     * I want to modify the name, description, or type.
     * I want my changes to be visible to all server members immediately.
 
-* As a channel creator/admin, I want to delete a channel.
+* As a user, I want to delete a channel.
   * When I select the delete option in channel settings:
     * I want to confirm deletion.
     * Upon confirmation, I want the channel and all its messages to be removed.
