@@ -22,7 +22,7 @@
   * When I enter invalid data on the log-up form:
     * I would like the website to inform me of the validations I failed to pass.
 
-### Servers - CRUD
+### Servers - (NOT PART OF MVP)
 * As a logged-in user, I want to create a new server.
   * When I click the "+" button in the server sidebar:
     * I want to see a form to enter server details (name, optional description, and icon).
@@ -41,7 +41,7 @@
     * Upon confirmation, I want the server and all associated data to be deleted.
     * I want to be redirected to my home view (`/channels/@me`).
 
-### Channels - CRUD
+### Channels - CRUD(MVP)
 * As a server member with appropriate permissions, I want to create channels.
   * When I click "Create Channel" in the server view:
     * I want to select the channel type (text, voice, announcement).
@@ -58,7 +58,7 @@
     * I want to confirm deletion.
     * Upon confirmation, I want the channel and all its messages to be removed.
 
-### Messaging - CRUD with WebSockets
+### Messaging - CRUD with WebSockets(MVP)
 * As a channel member, I want to send messages in a text channel.
   * When I type in the message input field and press Enter:
     * I want my message to be sent and appear in the channel immediately.
@@ -82,6 +82,9 @@
 ---
 
 ## Additional User Stories
+
+### Landing PAge
+* The default page for Rift should be a landing page that sells the product aesthetically and makes users understand what Rift(Discord Clone) is useful for.
 
 ### User Profile Management
 * As a user, I want to view and edit my profile information.
