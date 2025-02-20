@@ -2,7 +2,7 @@
 Rift(Discord Clone) User Stories
 MVP Features
 
-###Sign Up
+### Sign Up
 
 * As an unregistered user, I want to be able to sign up for a new account.
   * When I'm on the /signup page:
@@ -13,7 +13,7 @@ MVP Features
   * I would like the website to inform me of the validations I failed to pass.
   * I would like to see clear error messages for each validation issue.
 
-###Log in
+### Log in
 
 As a registered and unauthorized user, I want to be able to log in to the website via a login page.
 
