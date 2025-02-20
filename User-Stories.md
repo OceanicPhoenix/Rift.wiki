@@ -83,7 +83,7 @@
 
 ## Additional User Stories
 
-### Landing PAge
+### Landing Page
 * The default page for Rift should be a landing page that sells the product aesthetically and makes users understand what Rift(Discord Clone) is useful for.
 
 ### User Profile Management
